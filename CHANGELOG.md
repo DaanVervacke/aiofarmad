@@ -6,6 +6,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Before 1.0, breaking changes ship as minor bumps.
 
+## [0.6.8] - 2026-12-28
+
+### Bug Fixes
+
+- Run each gate job on its own Python version (#27)
+
+### Maintenance
+
+- Bump types-pyyaml (#15)
+- Bump ruff (#13)
+- Bump astral-sh/setup-uv (#12)
+- Bump the actions group with 2 updates (#16)
+- Bump types-pyyaml (#18)
+- Bump the dev-dependencies group across 1 directory with 3 updates (#19)
+- Bump types-pyyaml (#22)
+- Bump astral-sh/setup-uv (#20)
+- Fix the audit and docs build failures (#26)
+- Bump types-pyyaml (#25)
+- Bump the dev-dependencies group with 3 updates (#24)
+- Bump the actions group with 2 updates (#23)
+
 ## [0.6.7] - 2026-11-13
 
 ### Bug Fixes
@@ -142,6 +163,7 @@ Before 1.0, breaking changes ship as minor bumps.
 - Migrate the release drafter config and label workflows
 - Manage the changelog with git-cliff
 
+[0.6.8]: https://github.com/DaanVervacke/aiofarmad/compare/v0.6.7...v0.6.8
 [0.6.7]: https://github.com/DaanVervacke/aiofarmad/compare/v0.6.6...v0.6.7
 [0.6.6]: https://github.com/DaanVervacke/aiofarmad/compare/v0.6.5...v0.6.6
 [0.6.5]: https://github.com/DaanVervacke/aiofarmad/compare/v0.6.4...v0.6.5
